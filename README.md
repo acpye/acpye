@@ -31,6 +31,7 @@ Hi! I'm **Alice Pye**, a software developer who enjoys back-end development and 
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET-%235C2D91.svg?style=flat-square&amp;logo=opengl&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=flat-square&amp;logo=unity&logoColor=white" alt="Unity" />
   <img src="https://img.shields.io/badge/opengl-%235586A4.svg?style=flat-square&amp;logo=opengl&logoColor=white" alt="OpenGL" />
   <img src="https://img.shields.io/badge/cuda-%23000000.svg?style=flat-square&amp;logo=nVIDIA&logoColor=green" alt="CUDA" />
   <img src="https://img.shields.io/badge/git-%23F05033.svg?flat-square&logo=git&logoColor=white" alt="Git" />
