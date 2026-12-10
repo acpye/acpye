@@ -40,13 +40,13 @@ Hi! I'm **Alice Pye**, a software developer who enjoys back-end development and 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/Shiroiame-Kusu">
+  <a href="https://github.com/acpye">
     <img src="https://ghstats.dev/api/card?username=acpye&theme=tokyonight&hide=followers%2Cgrade%2Chours%2Cstreak%2Cavg%2Cactive_day%2Ctrend" alt="GitHub contribution activity graph" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shiroiame-Kusu">
+  <a href="https://github.com/acpye">
     <img src="https://ghstats.dev/api/langs?username=acpye&theme=tokyonight" alt="GitHub contribution streak" width="495" />
   </a>
 </p>
